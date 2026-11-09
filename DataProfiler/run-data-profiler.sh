@@ -27,6 +27,12 @@ elif [ "$(id -u)" -eq 0 ]; then
   chown 54321:54321 data_profiler_results
   CONTAINER_USER=54321:54321
 else
+  if [ ! -w data_profiler_results ]; then
+    echo "ERROR: '${PWD}/data_profiler_results' is not writable by the current user ($(id -un))." >&2
+    echo "It was probably created by an earlier run as root. Fix it with:" >&2
+    echo "  sudo chown -R $(id -u):$(id -g) '${PWD}/data_profiler_results'" >&2
+    exit 1
+  fi
   CONTAINER_USER="$(id -u):$(id -g)"
 fi
 
