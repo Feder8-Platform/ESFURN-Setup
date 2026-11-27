@@ -40,7 +40,7 @@ echo "DATA_FOLDER=/data" >> etl-runner.env
 echo "INSIDE_DOCKER=True" >> etl-runner.env
 # QA and DQD
 echo "QA_FOLDER_HOST=$QA_FOLDER_HOST" >> etl-runner.env
-echo "QA_FOLDER_ETL=/script/etl/gladel/reports" >> etl-runner.env
+echo "QA_FOLDER_ETL=/script/etl/esfurn/reports" >> etl-runner.env
 echo "RUN_DQD=false" >> etl-runner.env
 
 
