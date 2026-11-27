@@ -9,11 +9,11 @@
 2. Download the 'Data Profiler' run script:
     * Linux/MacOS:
       ```
-      curl -L https://raw.githubusercontent.com/solventrix/ESFURN-Setup/master/DataProfiler/run-data-profiler.sh --output run-data-profiler.sh  && chmod +x run-data-profiler.sh
+      curl -L https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/master/DataProfiler/run-data-profiler.sh --output run-data-profiler.sh  && chmod +x run-data-profiler.sh
       ```
     * Windows:
       ```
-      curl -L https://raw.githubusercontent.com/solventrix/ESFURN-Setup/master/DataProfiler/run-data-profiler.cmd --output run-data-profiler.cmd
+      curl -L https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/master/DataProfiler/run-data-profiler.cmd --output run-data-profiler.cmd
       ```
 3. Execute the script (from the directory where the script is downloaded)
     * Linux/MacOS:

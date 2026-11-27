@@ -6,7 +6,7 @@ if [ $(docker ps --filter "name=etl" | grep -w 'etl' | wc -l) = 1 ]; then
 fi
 
 echo "Download compose file"
-curl -fsSL https://raw.githubusercontent.com/solventrix/ESFURN-Setup/refs/heads/master/RunETL/docker-compose.yml --output docker-compose.yml
+curl -fsSL https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/refs/heads/master/RunETL/docker-compose.yml --output docker-compose.yml
 
 read -p "Site [EMC]: " esfurn_site
 esfurn_site=${esfurn_site:-EMC}

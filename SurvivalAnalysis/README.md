@@ -9,11 +9,11 @@
 2. Download the 'Survival Analysis' run script:
     * Linux/MacOS:
       ```
-      curl -L https://raw.githubusercontent.com/solventrix/ESFURN-Setup/master/SurvivalAnalysis/run-survival-analysis.sh --output run-survival-analysis.sh  && chmod +x run-survival-analysis.sh
+      curl -L https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/master/SurvivalAnalysis/run-survival-analysis.sh --output run-survival-analysis.sh  && chmod +x run-survival-analysis.sh
       ```
     * Windows:
       ```
-      curl -L https://raw.githubusercontent.com/solventrix/ESFURN-Setup/master/SurvivalAnalysis/run-survival-analysis.cmd --output run-survival-analysis.cmd
+      curl -L https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/master/SurvivalAnalysis/run-survival-analysis.cmd --output run-survival-analysis.cmd
       ```
 3. Execute the script (from the directory where the script is downloaded)
     * Linux/MacOS:

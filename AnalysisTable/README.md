@@ -14,11 +14,11 @@ An explanation of all table columns can be found in the [DDL](https://github.com
 2. Download the 'Analysis Table' run script:
     * Linux/MacOS:
       ```
-      curl -L https://raw.githubusercontent.com/solventrix/ESFURN-Setup/master/AnalysisTable/create-analysis-table.sh --output create-analysis-table.sh && chmod +x create-analysis-table.sh
+      curl -L https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/master/AnalysisTable/create-analysis-table.sh --output create-analysis-table.sh && chmod +x create-analysis-table.sh
       ```
     * Windows:
       ```
-      curl -L https://raw.githubusercontent.com/solventrix/ESFURN-Setup/master/AnalysisTable/create-analysis-table.cmd --output create-analysis-table.cmd
+      curl -L https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/master/AnalysisTable/create-analysis-table.cmd --output create-analysis-table.cmd
       ```
 3. Execute the script (from the directory where the script is downloaded)
     * Linux/MacOS:

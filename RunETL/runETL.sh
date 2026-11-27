@@ -23,7 +23,7 @@ CDM_SCHEMA=omopcdm
 VOCAB_SCHEMA=$CDM_SCHEMA
 
 echo "Download ETL questions"
-curl -fsSL https://raw.githubusercontent.com/solventrix/ESFURN-Setup/refs/heads/master/RunETL/questions.json --output questions.json
+curl -fsSL https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/refs/heads/master/RunETL/questions.json --output questions.json
 
 touch etl-runner.env
 # etl image

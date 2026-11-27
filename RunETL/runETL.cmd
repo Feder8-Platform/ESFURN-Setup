@@ -28,7 +28,7 @@ SET LOG_FOLDER=/log
 SET DATA_FOLDER=/data
 
 echo "Download ETL questions"
-curl -fsSL https://raw.githubusercontent.com/solventrix/ESFURN-Setup/refs/heads/master/RunETL/questions.json --output questions.json
+curl -fsSL https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/refs/heads/master/RunETL/questions.json --output questions.json
 
 echo "Run ETL"
 docker run -it --rm --name etl-runner --env THERAPEUTIC_AREA=%THERAPEUTIC_AREA% --env REGISTRY=%REGISTRY% --env ETL_IMAGE_NAME=%ETL_IMAGE_NAME% --env DATA_FOLDER_HOST=%DATA_FOLDER_HOST% --env LOG_FOLDER_HOST=%LOG_FOLDER_HOST% --env LOG_FOLDER=%LOG_FOLDER% --env DATA_FOLDER=%DATA_FOLDER% --env INSIDE_DOCKER=True --env QA_FOLDER_HOST=%QA_FOLDER_HOST% --env QA_FOLDER_ETL=%QA_FOLDER_ETL% --env RUN_DQD=false -v /var/run/docker.sock:/var/run/docker.sock -v %CD%/questions.json:/script/questions.json --network feder8-net %REGISTRY_ETL_RUNNER%/%REPOSITORY_ETL_RUNNER%/%IMAGE_ETL_RUNNER%:%TAG_ETL_RUNNER%

@@ -15,11 +15,11 @@
 3. Download the run script:
    * For Linux / MacOS:
      ```
-     curl -L https://raw.githubusercontent.com/solventrix/ESFURN-Setup/master/RunETL/runETL.sh --output runETL.sh && chmod +x runETL.sh
+     curl -L https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/master/RunETL/runETL.sh --output runETL.sh && chmod +x runETL.sh
      ```
    * For Windows:
      ```
-     curl -L https://raw.githubusercontent.com/solventrix/ESFURN-Setup/master/RunETL/runETL.cmd --output runETL.cmd
+     curl -L https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/master/RunETL/runETL.cmd --output runETL.cmd
      ```
 4. Execute the script by running `./runETL.sh` (Linux/MacOS) or `runETL.cmd` (Windows) from inside the directory where the script is located. It is possible that you will need to use the `sudo` command in Linux: `sudo ./runETL.sh`.
 5. The script will request for:
@@ -42,7 +42,7 @@
 
 1. Download the run script:
    ```
-   curl -L https://raw.githubusercontent.com/solventrix/ESFURN-Setup/master/RunETL/runETL-compose.sh --output runETL-compose.sh && chmod +x runETL-compose.sh
+   curl -L https://raw.githubusercontent.com/Feder8-Platform/ESFURN-Setup/master/RunETL/runETL-compose.sh --output runETL-compose.sh && chmod +x runETL-compose.sh
    ```
 2. Run script:
    ```
