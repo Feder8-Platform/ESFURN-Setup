@@ -10,7 +10,7 @@ docker pull $REGISTRY/$REPOSITORY/$IMAGE:$TAG
 
 docker run --rm --name fgfr-muc-survival-analysis \
 --env THERAPEUTIC_AREA=ESFURN \
---env SCRIPT_UUID=d55588b4-d9b9-4c8f-a116-a2f0794d5984 \
+--env SCRIPT_UUID=d9d5b53a-f37e-414a-a0ee-c4715fe48364 \
 -v "$PWD/results":/script/outputs \
 --network feder8-net \
 $REGISTRY/$REPOSITORY/$IMAGE:$TAG
